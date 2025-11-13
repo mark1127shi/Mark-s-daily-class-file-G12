@@ -1,0 +1,7 @@
+Mon 1
+Tue 2
+Wen 6
+Thu -1
+Fri 0
+Sat 2
+Sun 1.1

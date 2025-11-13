@@ -1,0 +1,7 @@
+12 | Login Attempt | Failed
+12 | Account Creation | Successful
+12 | Login Attempt | Failed
+12 | User Login | Successful
+12 | Money Deposit | $10000000000000000000000.00 | Successful
+12 | Money Withdrawal | $1000000000000000000000.00 | Successful
+12 | User Logout | Completed

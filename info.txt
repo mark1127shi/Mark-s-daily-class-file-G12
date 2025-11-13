@@ -1,0 +1,12 @@
+ID: 003
+Title: A
+Borrowed or not: Borrowed
+
+ID: 001
+Title: Python
+Borrowed or not: Borrowed
+
+ID: 002
+Title: Maths
+Borrowed or not: Not borrowed
+
